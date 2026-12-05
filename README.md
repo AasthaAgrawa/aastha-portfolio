@@ -1,49 +1,49 @@
-# Aastha Agrawal: Telling Stories with Data
+<a id="top"></a>
 
-| [home page](https://aasthaagrawa.github.io/aastha-portfolio/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+# Aastha Agrawal | Telling Stories with Data
 
-# Portfolio
-This is my public portfolio for Telling Stories with Data at CMU!  Here's where all my cool work will go.  You should probably hire me. 
+[Home](https://aasthaagrawa.github.io/aastha-portfolio/) | [Visualization gallery](dataviz-examples) | [Critique and redesign](critique-by-design) | [Final project](final-project-part-three)
 
-# About me
-Hi!  I'm Aastha. I'm currently pursuing MS in Information Systems Management at Carnegie Mellon University. Previously, I studied Computer Science at UMass Amherst, with a minor in Psychology and a certificate in Public Interest Technology.
+I use data visualization to turn a question into a story people can understand and act on. This portfolio brings together my work from Telling Stories with Data at Carnegie Mellon University.
 
-# What I hope to learn
-From this course, I want to possess the ability to make better design choices to communicate data better. I hope to learn how to choose effective visualizations, use color purposefully, and help an audience understand the main idea without having to work too hard.
+## About me
 
-After graduation, I hope to work in product management, where communicating insights clearly can help teams make better decisions. I want to apply what I learn here to presenting research, explaining product opportunities, and telling stories supported by data.
- 
-# Portfolio
-This portfolio documents my assignments, workshop exercises, and final project for Telling Stories with Data at CMU.
+Hi! I'm Aastha, a Master of Information Systems Management student at Carnegie Mellon University. I previously studied Computer Science at UMass Amherst, with a minor in Psychology and a certificate in Public Interest Technology.
 
-### Data visualization examples
+I'm interested in product management, AI, and human-centered design. I want to help teams understand what people need, make sense of evidence, and decide what to do next.
 
-[View data visualization examples](dataviz-examples)
+## Selected work
 
-Examples and exercises exploring different ways to communicate data.
+### When Campus AI Hits Its Limits
 
-### Visualizing government debt
+What can an hourly view of AI requests reveal that a monthly summary misses? My final project uses simulated CMU IronViz data to examine two short periods when requests frequently hit usage limits. The story connects those patterns to campus teaching examples and proposes an investigation and recovery pilot for campus IT.
 
-[View the assignment](visualizing-government-debt)
+**[Read the published story](https://carnegiemellon.shorthandstories.com/when-campus-ai-hits-its-limits/index.html)**
 
-### Critique by Design
+Explore the project process:
 
-[View my visualization critique](critique-by-design)
+- [Part I: Proposal, data, and initial sketches](final-project-part-one)
+- [Part II: Storyboards and user research](final-project-part-two)
+- [Part III: Final story and design reflection](final-project-part-three)
 
-An evaluation of an existing visualization and recommendations for improving its clarity and communication.
+### Critique and Redesign: PISA Reading Scores Across Europe
 
-### Workshops
+I examined how well a map supported country comparisons, developed Canva wireframes, and built a Tableau dot plot with a shared scale and an OECD reference line. The project documents the critique, feedback, and revisions behind the design.
 
-#### Controlling Color: The Simple Pie
+**[Explore the critique and redesign](critique-by-design)**
 
-Three versions of a pie chart exploring how color can communicate levels of interest, highlight positive responses, and focus attention on respondents under 30.
+### Visualization gallery
 
-Sketches and reflections will be added here.
+Browse selected visualizations with short explanations of the questions, design choices, and sources behind them. Each example links to the full project.
 
-### Final project
+**[View the visualization gallery](dataviz-examples)**
 
-My final project will be developed throughout the course.
+## What I practiced
 
-- [Part I: Proposal and initial exploration](final-project-part-one)
-- [Part II: Research and development](final-project-part-two)
-- [Part III: Final visualization and reflection](final-project-part-three)
+Across these projects, I focused on choosing charts that fit the question, using color to guide attention, adding useful reference points, and connecting individual visualizations into a clear narrative. I also learned to distinguish what a dataset shows from what still needs investigation.
+
+These are skills I want to bring into product management: making research and analysis easier to understand so teams can make informed decisions.
+
+---
+
+[Visualization gallery](dataviz-examples) | [Critique and redesign](critique-by-design) | [Final project](final-project-part-three) | [Back to top](#top)
