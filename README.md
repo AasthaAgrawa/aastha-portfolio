@@ -2,7 +2,7 @@
 
 # Aastha Agrawal | Telling Stories with Data
 
-[Home](https://aasthaagrawa.github.io/aastha-portfolio/) | [Visualization gallery](dataviz-examples) | [Critique and redesign](critique-by-design) | [Final project](final-project-part-three)
+[Home](https://aasthaagrawa.github.io/aastha-portfolio/) | [Visualization gallery](https://aasthaagrawa.github.io/aastha-portfolio/dataviz-examples) | [Critique and redesign](https://aasthaagrawa.github.io/aastha-portfolio/critique-by-design) | [Final project I](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-one) | [Final project II](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-two) | [Final project III](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-three)
 
 I use data visualization to turn a question into a story people can understand and act on. This portfolio brings together my work from Telling Stories with Data at Carnegie Mellon University.
 
