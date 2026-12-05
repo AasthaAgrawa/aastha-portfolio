@@ -1,5 +1,4 @@
 [Home](https://aasthaagrawa.github.io/aastha-portfolio/) | [Visualization gallery](https://aasthaagrawa.github.io/aastha-portfolio/dataviz-examples) | [Critique and redesign](https://aasthaagrawa.github.io/aastha-portfolio/critique-by-design) | [Final project I](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-one) | [Final project II](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-two) | [Final project III](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-three)
-|---|---|---|---|
 
 # Final Project Part III: When Campus AI Hits Its Limits
 
