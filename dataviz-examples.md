@@ -2,7 +2,7 @@
 
 # Visualization Gallery
 
-[Home](https://aasthaagrawa.github.io/aastha-portfolio/) | [Visualization gallery](dataviz-examples) | [Critique and redesign](critique-by-design) | [Final project](final-project-part-three)
+[Home](https://aasthaagrawa.github.io/aastha-portfolio/) | [Visualization gallery](https://aasthaagrawa.github.io/aastha-portfolio/dataviz-examples) | [Critique and redesign](https://aasthaagrawa.github.io/aastha-portfolio/critique-by-design) | [Final project I](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-one) | [Final project II](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-two) | [Final project III](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-three)
 
 These examples show how I used chart selection, color, and reference points to make a question easier to explore. The images are existing project drafts; the links lead to the full process and final work.
 
