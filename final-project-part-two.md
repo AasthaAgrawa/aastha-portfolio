@@ -1,4 +1,4 @@
-[Home page](./) | [Data viz examples](dataviz-examples) | [Critique by design](critique-by-design) | [Final project I](final-project-part-one) | [Final project II](final-project-part-two) | [Final project III](final-project-part-three)
+[Home](https://aasthaagrawa.github.io/aastha-portfolio/) | [Visualization gallery](https://aasthaagrawa.github.io/aastha-portfolio/dataviz-examples) | [Critique and redesign](https://aasthaagrawa.github.io/aastha-portfolio/critique-by-design) | [Final project I](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-one) | [Final project II](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-two) | [Final project III](https://aasthaagrawa.github.io/aastha-portfolio/final-project-part-three)
 
 # Final Project Part II: When Campus AI Hits Its Limits
 
